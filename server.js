@@ -4,6 +4,8 @@ const pool = require('./db');
 const app = express();
 const PORT = 3000;
 
+app.use(express.static('public'));
+
 // Shows the server is running.
 app.get('/', (req, res) => {
   res.json({ message: 'stock-alert API is running' });
